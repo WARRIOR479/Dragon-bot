@@ -1,0 +1,24 @@
+{
+    "intro": {
+        "title": "Welcome to the Server!",
+        "description": "We are glad to have you here.",
+        "color": 3447003,
+        "fields": [
+            {
+                "name": "Rule 1",
+                "value": "Be nice",
+                "inline": false
+            },
+            {
+                "name": "Rule 2",
+                "value": "No spam",
+                "inline": false
+            }
+        ]
+    },
+    "help_embed": {
+        "title": "Bot Help",
+        "description": "Here are the commands you can use.",
+        "color": 15158332
+    }
+}
